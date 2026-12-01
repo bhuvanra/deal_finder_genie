@@ -7,7 +7,7 @@
 You are building "Deal Finder Genie", a production-quality web app that aggregates the latest deals,
 price drops and offers from US online retailers (Best Buy, eBay, Walmart, Amazon, Home Depot, Lowe's,
 Costco, Target), tracks price history, scores deals, and alerts users. Read docs/API_RESEARCH.md and
-docs/DEVELOPMENT_PLAN.md before writing code and follow them. If they conflict with this prompt, ask me.
+docs/DEVELOPMENT_PLAN.md and docs/DATA_STRATEGY.md before writing code and follow them. If they conflict with this prompt, ask me.
 
 ## Hard constraints
 - Deploy target: a single IONOS Linux VPS (Ubuntu 24.04 LTS), NO Docker. Everything runs natively

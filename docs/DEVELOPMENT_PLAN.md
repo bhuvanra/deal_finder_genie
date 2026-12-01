@@ -4,7 +4,7 @@ Goal: a web app that regularly pulls current **deals, price drops and offers** f
 Best Buy, eBay, Home Depot, Lowe's, Costco and Target, normalises them, tracks price history, and
 shows them in a searchable deals feed with alerts. Hosted on an **IONOS Linux VPS without Docker**.
 
-See [API_RESEARCH.md](API_RESEARCH.md) for the data-source research.
+See [API_RESEARCH.md](API_RESEARCH.md) for the data-source research and [DATA_STRATEGY.md](DATA_STRATEGY.md) for the API-vs-scraping decision and per-retailer source chain.
 
 ## 1. Architecture
 
